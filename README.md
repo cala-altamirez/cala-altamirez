@@ -6,7 +6,7 @@ Soy **Estudiante de Ingeniería en Sistemas**, con un gran interés en el **Desa
 
 Además de mi formación, he tenido la valiosa oportunidad de **trabajar dando clases de Informática Educativa en escuelas secundarias**, lo cual me ha permitido combinar mi pasión por la tecnología con la enseñanza.
 
-### Foco e Intereses
+### Intereses
 
 * **Me interesa mucho el Desarrollo Web** (HTML, CSS, JavaScript, React).
 * **Busco colaborar en proyectos** que me permitan aplicar mis conocimientos tanto en el **backend** como en el **frontend**.
