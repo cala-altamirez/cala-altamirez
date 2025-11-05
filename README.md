@@ -11,7 +11,7 @@ Además de mi formación, he tenido la valiosa oportunidad de **trabajar dando c
 * **Me interesa mucho el Desarrollo Web** (HTML, CSS, JavaScript, React).
 * **Busco colaborar en proyectos** que me permitan aplicar mis conocimientos tanto en el **backend** como en el **frontend**.
 
-### 🛠️ Mis Herramientas y Tecnologías Favoritas
+### 🛠️ herramientas de uso
 
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
